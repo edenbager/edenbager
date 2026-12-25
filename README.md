@@ -10,8 +10,8 @@ I build small tools and test them. Looking for a student or junior backend or QA
 - **[Handoff Guard](https://edenbager.github.io/handoff-guard/)**: a Jira helper that writes a handover note where every line links to its source. Not in the Atlassian store yet.
 
 ## Course projects
-- [books-server](https://github.com/edenbager/books-server): Java REST API without a framework. 37 tests over real HTTP, Docker, automatic checks.
-- [http-server-cpp](https://github.com/edenbager/http-server-cpp): HTTP/1.1 server in C++ on raw sockets, one thread. 27 end-to-end tests.
+- [books-server](https://github.com/edenbager/books-server): Java REST API without a framework. 79 tests, most over real HTTP, Docker, automatic checks.
+- [http-server-cpp](https://github.com/edenbager/http-server-cpp): HTTP/1.1 server in C++ on raw sockets, one thread. 82 end-to-end checks.
 - [guess-market](https://github.com/edenbager/guess-market): Java prediction market with a Tomcat server and a JavaFX client.
 
 **Languages:** Java, C++, C, C#, Python

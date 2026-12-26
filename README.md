@@ -4,7 +4,7 @@ Computer science student at the Academic College of Tel Aviv-Yaffo (MTA), gradua
 I build small tools and test them. Looking for a student or junior backend or QA role in the Tel Aviv area.
 
 ## Open these first
-- **[Job boards page](https://edenbager.github.io/il-student-jobs/)**: student and junior tech roles in Israel from 71 company job boards, read several times a day. No server. [Code](https://github.com/edenbager/il-student-jobs)
+- **[Job boards page](https://edenbager.github.io/il-student-jobs/)**: student and junior tech roles in Israel from 71 company job boards, read about twice a day. No server. [Code](https://github.com/edenbager/il-student-jobs)
 - **[Hebrew subtitle fixer](https://edenbager.github.io/hebrew-srt-fixer/)**: puts the dot and the question mark back on the right side. Files stay in your browser. [Code](https://github.com/edenbager/hebrew-srt-fixer)
 - **[agent-seatbelts](https://github.com/edenbager/agent-seatbelts)**: checks that help stop an AI coding agent from merging its own work, deleting files or reading secrets.
 - **[Handoff Guard](https://edenbager.github.io/handoff-guard/)**: a Jira helper that writes a handover note where every line links to its source. Not in the Atlassian store yet.
